@@ -11,12 +11,10 @@ body {
 
 header {
     background-color: #4a0879;
-    color: white;
-
+    color: #ffffff;
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     padding: 20px 40px;
 }
 
@@ -29,7 +27,7 @@ nav ul {
 }
 
 nav a {
-    color: white;
+    color: #ffffff;
     text-decoration: none;
     font-size: 1.3rem;
 }
@@ -37,32 +35,12 @@ nav a {
 main {
     max-width: 1200px;
     margin: 0 auto;
+    padding: 20px;
 }
 
 main h2 {
     text-align: center;
-    margin: 41px 0;
-}
-
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-}
-
-figure {
-    text-align: center;
-}
-
-figure img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-}
-
-figcaption {
-    margin-top: 8px;
-    color: #4a0879;
+    margin: 40px 0;
 }
 
 .navigation {
@@ -73,11 +51,42 @@ figcaption {
 .navigation.open {
     display: flex;
     flex-direction: column;
+    gap: 10px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+.gallery section {
+    background-color: #ffffff;
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.gallery h3 {
+    color: #4a0879;
+    margin-bottom: 0.5rem;
+}
+
+.gallery p {
+    margin-bottom: 0.4rem;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
 }
 
 footer {
     background-color: #4a0879;
-    color: white;
+    color: #ffffff;
     text-align: center;
     padding: 15px;
     margin-top: 30px;
@@ -89,34 +98,4 @@ footer p {
 
 #lastModified {
     font-size: 1rem;
-}
-
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 1rem;
-}
-
-.gallery section {
-    background-color: white;
-    padding: 1rem;
-    border-radius: 10px;
-    text-align: center;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
-}
-
-.gallery img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.gallery h3 {
-    color: #4a0879;
-    margin-bottom: .5rem;
-}
-
-.gallery p {
-    margin-bottom: .4rem;
 }
