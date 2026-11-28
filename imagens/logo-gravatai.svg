@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60">
+  <rect width="240" height="60" rx="8" fill="#1B3B48" />
+  <path d="M22 38 Q35 22 52 34 T82 32" fill="none" stroke="#D97724" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M22 45 Q38 32 54 42 T82 40" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+  <circle cx="72" cy="29" r="2.5" fill="#F4F1EA" />
+  <text x="95" y="31" font-family="Montserrat, sans-serif" font-size="16" font-weight="700" fill="#F4F1EA">PESCA NO</text>
+  <text x="95" y="47" font-family="Montserrat, sans-serif" font-size="14" font-weight="700" fill="#D97724">GRAVATAÍ</text>
+</svg>

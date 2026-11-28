@@ -1,67 +1,117 @@
+/*----- CONFIGURAÇÃO GERAL -------*/
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/*----------- BODY --------------*/
 body {
+    font-size: 16px;
     font-family: Arial, sans-serif;
-    background-color: #f2f2f2;
+    background-color: #fff;
+    color: #000;
 }
 
-header {
-    background-color: #4a0879;
-    color: white;
+/*----------- HEADER --------*/
+header h1 {
+    padding: 20px;
+    background-color: #270544;
     text-align: center;
-    padding: 1rem;
+    color: #fff;
+    font-size: 1.5rem;
+    max-width: 600px;
+    margin: 0 auto;
+
 }
 
 main {
-    max-width: 700px;
-    margin: 2rem auto;
+    padding: 24px 1%;
 }
 
 form {
-    background-color: white;
-    padding: 2rem;
-    border-radius: 10px;
-}
-
-label {
-    display: block;
-    margin-top: 1rem;
-}
-
-input,
-select,
-textarea {
+    background-color: #ddd2e7;
+    border: 1px solid #BDB4BD;
+    border-radius: 7px;
+    margin: 0 auto;
     width: 100%;
-    padding: .75rem;
-    margin-top: .5rem;
+    padding: 24px;
+    max-width: 600px;
 }
 
-.rating label {
-    display: inline-block;
-    margin-right: 10px;
+form label,
+legend {
+    display: block;
+    font-size: 1rem;
+    font-weight: bold;
+    margin: 15px 0;
 }
 
-input[type="checkbox"],
-input[type="radio"] {
-    width: auto;
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    margin-bottom: 24px;
+    border: 1px solid #bdb4bd;
+    border-radius: 5px;
+    background-color: #fff;
+
+}
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+}
+
+form label:has(input[type="checkbox"]) {
+    display: block;
+    margin: 10px 0;
+}
+
+.estrelas {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.estrelas label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.estrelas input[type="radio"] {
+    width: 26px;
+    height: 26px;
 }
 
 input[type="submit"] {
-    background-color: #4a0879;
-    color: white;
-    border: none;
-    margin-top: 1.5rem;
+    border: 1px solid #bdb4bd;
+    background-color: #dfc6f3;
+    color: #000;
+    border-radius: 6px;
+    padding: .8rem;
+    width: 100%;
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-align: center;
     cursor: pointer;
+    margin-top: 15px;
 }
 
+/*------- FOOTER -----*/
+
 footer {
-    background-color: #4a0879;
-    color: white;
+    background-color: #270544;
+    color: #fff;
     text-align: center;
-    padding: 1rem;
-    margin-top: 2rem;
+    padding: 25px 15px;
+    font-size: 1.1rem;
+    line-height: 1.6;
 }
