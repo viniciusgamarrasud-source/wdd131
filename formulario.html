@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulário de avaliação de produto.">
+    <meta name="author" content="Vinícius Gamarra">
+
+    <title>Avaliação de Produto</title>
+
+    <link rel="stylesheet" href="estilos/formulario.css">
+
+    <script src="scripts/formulario.js" defer></script>
+
+
+</head>
+
+<body>
+
+<header>
+    <h1>Avaliação de Produto</h1>
+</header>
+
+<main>
+
+<form method="get" action="avaliacao.html>"
+
+    <label for="produto">
+        Nome do Produto *
+    </label>
+
+    <select id="produto" name="produto" required>
+        <option value="" disabled selected>
+            Selecione um Produto...
+        </option>
+    </select>
+
+    <label>
+        Classificação Geral *
+    </label>
+
+    <div class="rating">
+        <label><input type="radio" name="rating" value="1" required> ☆</label>
+        <label><input type="radio" name="rating" value="2"> ☆☆</label>
+        <label><input type="radio" name="rating" value="3"> ☆☆☆</label>
+        <label><input type="radio" name="rating" value="4"> ☆☆☆☆</label>
+        <label><input type="radio" name="rating" value="5"> ☆☆☆☆☆</label>
+    </div>
+
+    <label for="installation">
+        Data de Instalação *
+    </label>
+
+    <input
+        type="date"
+        id="installation"
+        name="installation"
+        required>
+
+    <label>
+        Recursos Úteis
+    </label>
+
+    <label>
+        <input type="checkbox"
+               id="design"
+               name="features"
+               value="Design">
+
+        Design
+    </label>
+
+    <label>
+        <input type="checkbox"
+               id="durability"
+               name="features"
+               value="Durabilidade">
+
+        Durabilidade
+    </label>
+
+    <label>
+        <input type="checkbox"
+               id="ease"
+               name="features"
+               value="Facilidade de Uso">
+
+        Facilidade de Uso
+    </label>
+
+    <label>
+        <input type="checkbox"
+               id="performance"
+               name="features"
+               value="Desempenho">
+
+        Desempenho
+    </label>
+
+    <label for="review">
+        Avaliação Escrita
+    </label>
+
+    <textarea
+        id="review"
+        name="review"
+        rows="5"></textarea>
+
+    <label for="username">
+        Nome de Usuário
+    </label>
+
+    <input
+        type="text"
+        id="username"
+        name="username">
+
+    <input
+        type="submit"
+        value="Enviar Avaliação">
+
+</form>
+
+</main>
+
+<footer>
+    <p>
+        © <span id="currentyear"></span>
+        🌺 Vinícius Gamarra 🌺 Brasil
+    </p>
+
+    <p id="lastModified"></p>
+</footer>
+
+</body>
+</html>
