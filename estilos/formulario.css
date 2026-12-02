@@ -5,7 +5,6 @@
     box-sizing: border-box;
 }
 
-/*----------- BODY --------------*/
 body {
     font-size: 16px;
     font-family: Arial, sans-serif;
@@ -13,7 +12,6 @@ body {
     color: #000;
 }
 
-/*----------- HEADER --------*/
 header h1 {
     padding: 20px;
     background-color: #270544;
@@ -22,21 +20,31 @@ header h1 {
     font-size: 1.5rem;
     max-width: 600px;
     margin: 0 auto;
-
 }
 
 main {
     padding: 24px 1%;
 }
 
+.confirmacao {
+    text-align: center;
+    line-height: 2;
+}
+
+/*----------- FORMULÁRIO --------*/
 form {
     background-color: #ddd2e7;
-    border: 1px solid #BDB4BD;
+    border: 1px solid #bdb4bd;
     border-radius: 7px;
     margin: 0 auto;
     width: 100%;
-    padding: 24px;
     max-width: 600px;
+    padding: 24px;
+}
+
+fieldset {
+    border: none;
+    margin-bottom: 24px;
 }
 
 form label,
@@ -59,24 +67,20 @@ textarea {
     border: 1px solid #bdb4bd;
     border-radius: 5px;
     background-color: #fff;
-
 }
 
 input[type="checkbox"] {
     width: 18px;
     height: 18px;
     margin-right: 8px;
-}
-
-form label:has(input[type="checkbox"]) {
-    display: block;
-    margin: 10px 0;
+    vertical-align: middle;
 }
 
 .estrelas {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-around;
-    text-align: center;
+    gap: 8px;
 }
 
 .estrelas label {
@@ -92,21 +96,19 @@ form label:has(input[type="checkbox"]) {
 }
 
 input[type="submit"] {
+    width: 100%;
+    margin-top: 15px;
+    padding: .8rem;
     border: 1px solid #bdb4bd;
+    border-radius: 6px;
     background-color: #dfc6f3;
     color: #000;
-    border-radius: 6px;
-    padding: .8rem;
-    width: 100%;
-    font-weight: bold;
     font-size: 1.5rem;
-    text-align: center;
+    font-weight: bold;
     cursor: pointer;
-    margin-top: 15px;
 }
 
 /*------- FOOTER -----*/
-
 footer {
     background-color: #270544;
     color: #fff;

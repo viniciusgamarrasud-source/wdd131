@@ -1,19 +1,13 @@
-let contador =
-Number(localStorage.getItem("reviews")) || 0;
+const parametros = new URLSearchParams(window.location.search);
+let total = Number(localStorage.getItem("totalAvaliacoes")) || 0;
 
-contador++;
+// Só conta quando a página é aberta com os dados do formulário
+if (parametros.has("produto")) {
+    total++;
+    localStorage.setItem("totalAvaliacoes", total);
+}
 
-localStorage.setItem(
-    "reviews",
-    contador
-);
+document.querySelector("#contador").textContent = `Avaliações concluídas: ${total}`;
 
-document.querySelector("#contador")
-.textContent =
-`Você enviou ${contador} avaliações.`;
-
-document.querySelector("#currentyear").textContent =
-new Date().getFullYear();
-
-document.querySelector("#lastModified").textContent =
-`Última Modificação: ${document.lastModified}`;
+document.querySelector("#currentyear").textContent = new Date().getFullYear();
+document.querySelector("#lastModified").textContent = `Última modificação: ${document.lastModified}`;
