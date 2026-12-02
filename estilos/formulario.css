@@ -117,3 +117,24 @@ footer {
     font-size: 1.1rem;
     line-height: 1.6;
 }
+
+/*------- TELAS MAIORES -----*/
+@media screen and (min-width: 600px) {
+    main {
+        padding: 40px 1%;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    form {
+        padding: 32px;
+    }
+
+    input[type="submit"] {
+        display: block;
+        width: 60%;
+        margin: 24px auto 0;
+    }
+}
