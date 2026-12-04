@@ -372,3 +372,27 @@ footer a {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+main > * {
+  min-width: 0;
+}
+
+.hero img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+
+.hero-overlay {
+  position: relative;
+  min-height: 260px;
+}
+
+@media (min-width: 768px) {
+  .hero img {
+    height: 100%;
+  }
+
+  .hero-overlay {
+    min-height: 320px;
+  }
+}
