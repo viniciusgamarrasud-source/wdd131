@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Regras ambientais do Banhado Grande, período do defeso (piracema) e formulário de contato para relatos de pesca no Rio Gravataí.">
+  <meta name="author" content="Vinicius Gamarra">
+  <title>Defeso &amp; Contato | Pesca no Gravataí</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/main.css">
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-bar">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">🎣</span>
+        <div class="brand-name">PESCA NO <span>GRAVATAÍ</span></div>
+      </a>
+      <button id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav id="primary-nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="especies.html">Espécies &amp; Iscas</a></li>
+          <li><a href="contato.html" class="active">Defeso &amp; Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="grid-2">
+      <article class="card">
+        <h1>Defeso (Piracema) e Cuidados Ambientais</h1>
+        <p>A bacia hidrográfica do Rio Gravataí integra a Área de Proteção Ambiental (APA) do Banhado Grande, fundamental para a reprodução dos peixes nativos.</p>
+        <p><strong>Boas práticas obrigatórias:</strong></p>
+        <ul>
+          <li>Respeite o período da piracema (outubro a janeiro) conforme portarias ambientais estaduais e federais.</li>
+          <li>Mantenha sua licença de pesca amadora válida junto aos órgãos competentes.</li>
+          <li>Recolha todo o lixo, linhas de náilon e embalagens de iscas ao sair do pesqueiro.</li>
+          <li>Devolva exemplares abaixo do tamanho mínimo ou matrizes ovadas imediatamente à água.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Registrar Relato ou Dúvida</h2>
+        <p>Compartilhe suas observações sobre as condições do rio ou envie sua dúvida. Relatos salvos neste navegador: <strong id="contador-relatos">0</strong>.</p>
+        <form id="relato-form">
+          <div class="form-group">
+            <label for="nome-pescador">Seu Nome *</label>
+            <input type="text" id="nome-pescador" name="nome" required placeholder="Ex.: João Silva">
+          </div>
+
+          <div class="form-group">
+            <label for="email-pescador">E-mail para Retorno *</label>
+            <input type="email" id="email-pescador" name="email" required placeholder="nome@exemplo.com">
+          </div>
+
+          <div class="form-group">
+            <label for="ponto-pesca">Trecho / Região *</label>
+            <select id="ponto-pesca" name="ponto" required>
+              <option value="" disabled selected>Selecione a região...</option>
+              <option value="Barranca — Gravataí">Barranca — Gravataí</option>
+              <option value="Proximidades do Banhado Grande">Proximidades do Banhado Grande</option>
+              <option value="Trecho Cachoeirinha / Ponte">Trecho Cachoeirinha / Ponte</option>
+              <option value="Pesca Embarcada (Canal)">Pesca Embarcada (Canal)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="especie-capturada">Espécie Principal *</label>
+            <select id="especie-capturada" name="especie" required>
+              <option value="" disabled selected>Selecione a espécie...</option>
+              <option value="Jundiá">Jundiá</option>
+              <option value="Traíra">Traíra</option>
+              <option value="Pintado">Pintado</option>
+              <option value="Piava">Piava</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem-relato">Observações ou Dúvida *</label>
+            <textarea id="mensagem-relato" name="mensagem" rows="4" required placeholder="Descreva o nível da água, isca utilizada ou sua pergunta..."></textarea>
+          </div>
+
+          <button type="submit" class="btn">Registrar Relato de Pesca</button>
+        </form>
+        <div id="relato-feedback" aria-live="polite"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Vinicius Gamarra | Pesca no Gravataí — <a href="referencias.html">Referências e Créditos</a></p>
+  </footer>
+</body>
+</html>

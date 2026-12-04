@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#E8E3D7" />
+  <path d="M68 112 Q165 60 280 96 L342 72 L326 112 L342 152 L280 128 Q165 164 68 112 Z" fill="#8C999E" />
+  <path d="M135 112 L275 112" stroke="#D97724" stroke-width="5" opacity="0.85" />
+  <path d="M210 132 L235 152 L245 128 Z" fill="#D97724" />
+  <circle cx="96" cy="104" r="5" fill="#FFFFFF" /><circle cx="96" cy="104" r="2.5" fill="#1E242B" />
+  <text x="200" y="200" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2D4739" text-anchor="middle">Piava (Megaleporinus obtusidens)</text>
+</svg>

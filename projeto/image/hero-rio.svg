@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B3B48" />
+      <stop offset="100%" stop-color="#2D4739" />
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#142C36" />
+      <stop offset="50%" stop-color="#1B3B48" />
+      <stop offset="100%" stop-color="#244B5A" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" fill="url(#sky)" />
+  <circle cx="960" cy="110" r="48" fill="#D97724" opacity="0.85" />
+  <path d="M0 240 Q180 190 360 230 T720 220 T1200 235 L1200 270 L0 270 Z" fill="#1F3529" />
+  <rect y="255" width="1200" height="165" fill="url(#water)" />
+  <path d="M80 300 Q220 285 360 300 T640 300 T920 300" fill="none" stroke="#F4F1EA" stroke-width="2.5" opacity="0.35" />
+  <path d="M180 345 Q350 330 520 345 T880 345 T1140 345" fill="none" stroke="#D97724" stroke-width="2" opacity="0.45" />
+</svg>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de espécies do Rio Gravataí (jundiá, traíra, pintado, piava), filtros por modalidade e tabela comparativa de equipamentos.">
+  <meta name="author" content="Vinicius Gamarra">
+  <title>Espécies &amp; Iscas | Pesca no Gravataí</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/main.css">
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-bar">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">🎣</span>
+        <div class="brand-name">PESCA NO <span>GRAVATAÍ</span></div>
+      </a>
+      <button id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav id="primary-nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="especies.html" class="active">Espécies &amp; Iscas</a></li>
+          <li><a href="contato.html">Defeso &amp; Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h1 class="section-title">Espécies Comuns do Rio Gravataí</h1>
+      <p>Filtre pela modalidade desejada para encontrar os peixes mais frequentes e as iscas recomendadas:</p>
+      <div class="filter-bar" role="group" aria-label="Filtrar espécies por modalidade">
+        <button type="button" class="filter-btn active" data-filter="todos">Todas as Modalidades</button>
+        <button type="button" class="filter-btn" data-filter="barranca">Pesca de Barranca</button>
+        <button type="button" class="filter-btn" data-filter="embarcado">Pesca Embarcada</button>
+      </div>
+      <div id="especies-container" class="grid-2"></div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Tabela Comparativa de Tralhas e Equipamentos</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Modalidade</th>
+              <th>Vara Recomendada</th>
+              <th>Linha Principal</th>
+              <th>Anzol / Garateia</th>
+              <th>Espécies-Alvo</th>
+            </tr>
+          </thead>
+          <tbody id="tabela-equipamentos-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Vinicius Gamarra | Pesca no Gravataí — <a href="referencias.html">Referências e Créditos</a></p>
+  </footer>
+</body>
+</html>
