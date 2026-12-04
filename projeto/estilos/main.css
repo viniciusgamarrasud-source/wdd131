@@ -396,3 +396,8 @@ main > * {
     min-height: 320px;
   }
 }
+
+.brand-name span,
+footer a {
+  color: #F5A04C;
+}
