@@ -173,7 +173,7 @@ function configurarFormularioRelato() {
   form.addEventListener("submit", (event) => {
     event.preventDefault();
 
-    const nome = document.querySelector("#nome-pescador").value.trim();
+    const nome = document.querySelector("#nome-pescador").value.trim().replace(/</g, "&lt;");
     const localPesca = document.querySelector("#ponto-pesca").value;
     const especie = document.querySelector("#especie-capturada").value;
 
