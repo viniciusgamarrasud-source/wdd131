@@ -85,10 +85,10 @@ function verificarStatusPiracema() {
 
   const mesAtual = new Date().getMonth() + 1;
 
-  if (mesAtual >= 10 || mesAtual <= 1) {
+  if (mesAtual >= 11 || mesAtual <= 1) {
     alertaEl.innerHTML = `
       <strong>Atenção — Período de Defeso (Piracema) Ativo:</strong> 
-      Entre outubro e janeiro, a pesca de espécies nativas na bacia hidrográfica sofre restrições legais para reprodução. Consulte as normas vigentes antes de pescar.
+      Entre novembro e janeiro, a pesca de espécies nativas na bacia hidrográfica sofre restrições legais para reprodução. Consulte as normas vigentes antes de pescar.
     `;
   } else {
     alertaEl.innerHTML = `
